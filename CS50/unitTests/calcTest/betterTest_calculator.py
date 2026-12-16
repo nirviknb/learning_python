@@ -1,4 +1,4 @@
-from calculator import square
+from CS50.unitTests.calcTest.calculator import square
 import pytest
 def test_postive():
     assert square(2)==4

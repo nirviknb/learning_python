@@ -1,4 +1,4 @@
-from calculator import square
+from CS50.unitTests.calcTest.calculator import square
 def main():
     test_square()
 
