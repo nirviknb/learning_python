@@ -8,7 +8,7 @@ students=[
 
 houses=set()
 for student in students:
-    houses.add(student["house"])
+    houses.add(student["house"]) #add for set(), append for list()
 
 for house in sorted(houses):
     print(house)

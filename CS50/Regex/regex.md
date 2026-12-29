@@ -25,3 +25,17 @@ re.DOTALL
 
 usecase:
 re.search(r"^\w+@\w+\.edu$", email, re.IGNORECASE)
+
+
+re.sub(pattern,repl, string, count, flags=0)
+    replaces occurrences of pattern in string with repl and returns a new string
+
+    Unlike re.match, re.fullmatch and re.search __ which return a match object or None-- re.sub() is for reqriting/transforming text
+
+    pattern: Regex to search for( use raw strings like r"\s+")
+    repl: Replacement string or callback function func(match)-> str
+    string: input text to transform
+    count: Maximum number of replacements( 0 means replace all; 1 means first match only).
+    flags: Optional regex flags(e.g. re.IGNORECASE, re.MULTILINE)
+
+    
